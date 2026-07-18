@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+react-app/node_modules/
+functions/ksp_crime_assistant_function/node_modules/
+
+# Build output
+react-app/build/
+
+# Secrets — never commit API keys
+functions/ksp_crime_assistant_function/catalyst-config.json
+
+# Logs
+catalyst-debug.log
+npm-debug.log*
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+.vscode/
